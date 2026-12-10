@@ -14,3 +14,9 @@ Course slides, handouts, and assignment instructions are often shared across sev
 ## Target Users
 
 Undergraduate students, course instructors, and teaching assistants.
+
+## Benefits
+
+- Students can find course materials faster.
+- A central folder makes it easier to find the latest version of each file.
+- Instructors can share one link for the entire semester.

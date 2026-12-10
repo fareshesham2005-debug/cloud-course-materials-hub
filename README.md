@@ -1,5 +1,9 @@
 # Cloud Course Materials Hub
 
+## Problem
+
+Course slides, handouts, and assignment instructions are often shared across several channels. Students can spend time looking for a file or accidentally use an outdated version.
+
 ## Proposed Idea
 
 - Give each course one shared folder in a university-approved cloud service.
